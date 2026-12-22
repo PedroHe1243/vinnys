@@ -1,0 +1,19 @@
+Vinny's Pizzaria
+
+index.html         página (cardápio e preços ficam aqui)
+css/style.css      cores, fontes, layout e animações
+js/script.js       pedido, total, meio a meio e horário
+assets/img/        logo em vetor (SVG)
+
+Para ver: extraia o ZIP e abra index.html (com internet).
+Para publicar: envie o conteúdo da pasta para a raiz da hospedagem.
+As fotos (Unsplash) e as fontes (Google Fonts) carregam pela internet.
+
+Para mudar um preço: procure class="preco" no index.html.
+O total e a meio a meio se ajustam sozinhos.
+
+Antes de publicar:
+- trocar sabores e preços de exemplo pelos reais
+- confirmar a regra da meio a meio (hoje: sabor mais caro)
+- confirmar entrega e retirada
+- conferir as fotos e a logo
